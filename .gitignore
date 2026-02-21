@@ -1,6 +1,7 @@
 __pycache__/
 vscode_env/
 *.h5
+*.keras
 *.pkl
 *.csv
 *.json

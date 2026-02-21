@@ -65,8 +65,8 @@ history = model.fit(
 print(f"\nTraining stopped at epoch {len(history.history['loss'])}")
 
 # ── Save model ────────────────────────────────────────────────────────────────
-model.save("autoencoder.h5")
-print("✅ Autoencoder saved → autoencoder.h5")
+model.save("autoencoder.keras")
+print("✅ Autoencoder saved → autoencoder.keras")
 
 # ── Calibrate detection threshold dynamically ─────────────────────────────────
 # Threshold = mean reconstruction error + 2 standard deviations on normal data
