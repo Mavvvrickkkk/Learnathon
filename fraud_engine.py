@@ -5,7 +5,7 @@ import os
 
 # ── Load global models once at startup ──────────────────────────────────────
 scaler = joblib.load("scaler.pkl")
-autoencoder = tf.keras.models.load_model("autoencoder.h5")
+autoencoder = tf.keras.models.load_model("autoencoder.keras")
 
 # ── Cache per-user Digital Twin models (avoid reloading from disk each call) ─
 twin_cache = {}

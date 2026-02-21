@@ -1,0 +1,9 @@
+pandas
+numpy
+faker
+scikit-learn
+joblib
+tensorflow
+matplotlib
+streamlit
+flask
